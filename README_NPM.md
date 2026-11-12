@@ -12,6 +12,17 @@ The SciChartReact itself is MIT licensed, find the core library licensing info a
 
 :books: [Component API (Storybook)](https://abtsoftware.github.io/scichart-react/?path=/docs/example-scichartreact--docs)
 
+## What does SciChart.React do?
+
+-   Neatly wraps up the lifecycle of SciChart.js into a React component to ensure proper initialization and memory cleanup.
+-   Provides a number of ways to configure a chart (via JSON config or initialization function)
+-   Can be used to build dashboards with multiple linked charts:
+    -   [Server Traffic Dashboard Demo](https://www.scichart.com/demo/react/server-traffic-dashboard)
+    -   [Oil and Gas Dashboard Demo](https://www.scichart.com/demo/react/oil-and-gas-dashboard-showcase)
+    -   [Semiconductors Dashboard Demo](https://www.scichart.com/demo/react/semiconductors-dashboard)
+    -   [Polar Gauge FIFO Dashboard Demo](https://www.scichart.com/demo/react/polar-gauge-fifo-dashboard)
+    -   [Multiple Chart Performance Dashboard Demo](https://www.scichart.com/demo/react/multiple-chart-dashboard-performance-demo)
+
 ## Getting Started
 
 ### Prerequisites

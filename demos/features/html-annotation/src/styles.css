@@ -1,0 +1,26 @@
+.App {
+    font-family: sans-serif;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+    margin-block: 8px;
+}
+
+.annotation-label {
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: #1f2933;
+    border: 1px solid #50c7e0;
+    color: #ffffff;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.annotation-label__title {
+    color: #50c7e0;
+    font-family: monospace;
+}
